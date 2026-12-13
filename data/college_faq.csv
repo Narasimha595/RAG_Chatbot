@@ -1,0 +1,41 @@
+id,category,question,answer
+1,Admission,How can I apply for admission?,Students can apply through the online admission portal or visit the college admission office.
+2,Admission,What is the eligibility for BTech?,Students must complete Class 12 with Physics Chemistry and Mathematics with at least 60 percent marks.
+3,Admission,What documents are required for admission?,Students must submit Class 10 and 12 marksheets transfer certificate identity proof and passport-size photographs.
+4,Courses,What undergraduate courses are available?,The college offers BTech programs in CSE ECE EEE Mechanical Civil and Artificial Intelligence.
+5,Courses,What is the duration of BTech?,The BTech program lasts four years and consists of eight semesters.
+6,Courses,Does the college offer postgraduate courses?,The college offers MTech MBA and MCA programs.
+7,Fees,What is the annual BTech tuition fee?,The annual BTech tuition fee is INR 85000.
+8,Fees,Can students pay fees in installments?,Students can pay tuition fees in two installments per academic year.
+9,Fees,What payment methods are accepted?,The college accepts UPI debit cards credit cards and net banking.
+10,Hostel,Does the college provide hostel facilities?,Separate hostel facilities are available for boys and girls.
+11,Hostel,What is the annual hostel fee?,The annual hostel fee is INR 65000 including accommodation and meals.
+12,Hostel,Is WiFi available in the hostel?,Free WiFi is available in all hostel buildings.
+13,Hostel,What facilities are available in the hostel?,Hostels provide furnished rooms drinking water laundry security and dining facilities.
+14,Placements,Does the college provide placement assistance?,The placement cell provides career guidance technical training mock interviews and recruitment assistance.
+15,Placements,Which companies recruit from the college?,Recruiting companies include TCS Infosys Wipro Accenture and Cognizant.
+16,Placements,What is the highest placement package?,The highest recorded placement package in the sample dataset is 18 LPA.
+17,Placements,What is the average placement package?,The average placement package in the sample dataset is 5 LPA.
+18,Placements,Does the college provide internship opportunities?,The placement cell assists students in finding internship opportunities.
+19,Scholarships,Are scholarships available?,Merit-based and need-based scholarships are available for eligible students.
+20,Scholarships,How can students apply for scholarships?,Students can submit scholarship applications through the scholarship office.
+21,Library,What are the library timings?,The library operates from 8 AM to 8 PM Monday through Saturday.
+22,Library,Does the college have a digital library?,The digital library provides access to electronic books research papers and online journals.
+23,Library,How many books can a student borrow?,Students can borrow up to four books for fourteen days.
+24,Transport,Does the college provide bus facilities?,College buses operate on designated routes covering nearby towns and residential areas.
+25,Transport,What is the annual transportation fee?,The annual transportation fee is INR 20000.
+26,Examination,What is the minimum attendance requirement?,Students must maintain at least 75 percent attendance to appear for semester examinations.
+27,Examination,What is the minimum passing percentage?,Students must obtain at least 40 percent marks to pass a subject.
+28,Examination,How can students check examination results?,Students can check examination results through the student portal.
+29,Facilities,Does the college have computer laboratories?,The college provides computer laboratories with internet access and required software.
+30,Facilities,Does the college provide sports facilities?,The college provides facilities for cricket football basketball volleyball and indoor games.
+31,Facilities,Is medical assistance available on campus?,A campus health center provides first aid and basic medical assistance.
+32,Facilities,Does the college have a cafeteria?,The campus cafeteria provides breakfast lunch snacks and beverages.
+33,Academic,What are the college working hours?,The college operates from 9 AM to 4 PM Monday through Saturday.
+34,Academic,What is the academic year duration?,The academic year consists of two semesters.
+35,Academic,Does the college organize technical events?,The college organizes hackathons coding competitions workshops and technical seminars.
+36,Academic,Are industry certification programs available?,Students can participate in industry-oriented certification and skill development programs.
+37,Support,How can students contact the administration?,Students can visit the administration office during college working hours.
+38,Support,Does the college provide counseling services?,Academic and personal counseling services are available for students.
+39,Support,How can students submit complaints?,Students can submit complaints through the student grievance portal.
+40,Support,Is there an anti-ragging committee?,The college has an anti-ragging committee to maintain a safe campus environment.
